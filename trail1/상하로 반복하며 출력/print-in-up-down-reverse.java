@@ -10,16 +10,10 @@ public class Main {
         for(int i = 1; i <= n; i++){
             for(int j = 1; j <= n; j++){
                 if(j % 2 != 0)
-                    System.out.print(cnt1);
+                    System.out.print(i);
                 else
-                    System.out.print(cnt2);
+                    System.out.print(n - i+1);
             }
-            cnt1++;
-            if(cnt1==n+1)
-                cnt1=1;
-            cnt2--;
-                if(cnt2 == 0)
-                cnt2=n;
             System.out.println();
         }
     }
